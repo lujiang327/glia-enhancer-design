@@ -1,0 +1,5 @@
+geo_sample	4dn_experiment_set	4dn_fragment_file	matching_geo_and_4dn_md5	4dn_description
+GSM8509014	4DNES1YEAN9J	4DNFIKS7MX7A	4d06eb7ff562d4e9855d3df4b8f271e8	Single cell RNA-seq (scATACseq) in retina tissue from mouse (76 days old)  donor 1
+GSM8509015	4DNES4UXZAGM	4DNFIW8PQE7N	14892e05ea679412383a9a565158debc	Single cell RNA-seq (scATACseq) in retina tissue from mouse (76 days old) donor 2
+GSM8509017	4DNESBO9L1SE	4DNFIVMVKBGK	8d8d0e95b8f5664acad6a043a10b56a4	Single cell RNA-seq (scATACseq) in retina tissue from mouse (152 days ID: A975) donor 3
+GSM8509016	4DNESMM5I4CM	4DNFIKHH7UGK	99eebad00a3e17cfa7b684ff49ec0ea3	Single cell RNA-seq (scATACseq) in retina tissue from mouse (152 days ID: A976) donor 4

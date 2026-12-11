@@ -1,0 +1,20 @@
+local_input	source	size_bytes	sha256	role
+sciadv.adv9162_sm.pdf	https://pmc-oa-opendata.s3.amazonaws.com/PMC13394472.1/sciadv.adv9162_sm.pdf	4184628	eaa51f15070d683994f1fc822eaadb90fabc24268d79ea58116c32fb4893637c	Published atlas supplementary figures
+sciadv.adv9162_tables_s1_to_s15.zip	https://pmc-oa-opendata.s3.amazonaws.com/PMC13394472.1/sciadv.adv9162_tables_s1_to_s15.zip	17976093	369dd4444963b3f4c67aaf11160bb4d9f45b8370a5b07da7b09aac5a0fec875c	Published atlas supplementary tables
+gse276923.xml.tgz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276923/miniml/GSE276923_family.xml.tgz	4636	033d26e6c1e7fc32003220f2ea9359a6e13f2fcec291a35b6e104ef7888123ad	Mouse atlas source metadata
+gse236627.xml.tgz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236627/miniml/GSE236627_family.xml.tgz	5667	82e978921443b01042cca4062e48eac8c43d3816738742f1bf71e8f0d1a0326a	Independent source metadata
+wt_atac_all.tar	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236627/suppl/GSE236627_RAW.tar	4423680	57580338473c4bde8f6f88c7d6a43d4b4f6a628dc7e65ec19fb7ef9cddad7f74	Only the WT NarrowPeak member was analyzed
+mm10_ncbiRefSeq.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeq.txt.gz	5585058	8f3aace6f00adc4a83103d5f88ebefda7d3fbf1d1982aec976548e5ed607c1d9	mm10 RefSeq transcripts
+mm10_gap.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/gap.txt.gz	9850	917f2bb970e9406b26d018fb6cfd55e444a653a7c9785d2b79e8c448114f8993	mm10 assembly gap mask
+mm10_blacklist.gz	https://github.com/Boyle-Lab/Blacklist/blob/master/lists/mm10-blacklist.v2.bed.gz	30412	febafb843c6df492f9a9fc418f8796762ee899d9864330fb509ae2d38ddc0b46	mm10 ENCODE blacklist v2
+author_release.zip	https://doi.org/10.5281/zenodo.21465091	12218293	3b32c8b8f591864a3ad3709c05cc32a0089833eb060891f4b40225766c66be45	Author code and example archive consulted
+GSM8509014_LL_8_fragments.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8509nnn/GSM8509014/suppl/GSM8509014_LL_8_fragments.bed.gz	717280943	b3872160df89fe5c7b7b6ecb2cf4af2252ead0f9473251f9c0b1d3f84decda6f	Primary fragment file; corruption in chr8
+GSM8509015_LL_11_fragments.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8509nnn/GSM8509015/suppl/GSM8509015_LL_11_fragments.bed.gz	719289753	dd3b6a1f27139ce74c409f0e3f934cdebbb57ca073d5b14611d3347ba4785761	Primary fragment file; intact
+GSM8509016_LL_120_fragments.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8509nnn/GSM8509016/suppl/GSM8509016_LL_120_fragments.bed.gz	457933575	9eb0352ade87e7bfa488c49fae451ba816c1e04e7a4a29f020354b7c52d69221	Primary fragment file; intact
+GSM8509017_LL_134_fragments.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8509nnn/GSM8509017/suppl/GSM8509017_LL_134_fragments.bed.gz	418366184	1985aa8b9859b1cca6137c33ee063c958b4e5e485362929c4ae20e00477c6006	Primary fragment file; intact
+4DNES1YEAN9J.json	https://data.4dnucleome.org/4DNES1YEAN9J/?format=json	20520	c6c88765dea38292e32283ee363d965602aa5e256b924fe16098dad37c784a99	4DN experiment and processed-file metadata
+4DNES4UXZAGM.json	https://data.4dnucleome.org/4DNES4UXZAGM/?format=json	20519	e7bec4224292b59790f2c8bb3eb2be284ca638e5d51a97763a884fe7b666c74e	4DN experiment and processed-file metadata
+4DNESBO9L1SE.json	https://data.4dnucleome.org/4DNESBO9L1SE/?format=json	20559	124387a7818659573f21e5d6a80ab51b3d80374dc510347024bb49655418161d	4DN experiment and processed-file metadata
+4DNESMM5I4CM.json	https://data.4dnucleome.org/4DNESMM5I4CM/?format=json	20557	e35b98233d2e92a28cec8a325d75ba32c8169f19fb029aa33c8fb0733037c732	4DN experiment and processed-file metadata
+primary_ena_runs.tsv	https://www.ebi.ac.uk/ena/browser/view/PRJNA1159737	456	b7e8627f0c1c50f73313a35f22058596ef0b416c5542c94081a58dc9527c26b7	Atlas ENA run read depths
+independent_ena_runs.tsv	https://www.ebi.ac.uk/ena/browser/view/PRJNA991920	2222	ae36726917949697a5fccbacbf449d060d3b7f10130d5889969af6d15ba6063b	Independent WT run read depths

@@ -1,0 +1,40 @@
+{
+  "atlas": "UCSC Mouse Retina Cell Atlas all-cells expression matrix",
+  "url": "https://retina.cells.ucsc.edu/retina/mrca/rna/full/",
+  "matrix_index": "exprMatrix.json",
+  "metadata": "meta.tsv",
+  "gene_float_format": "binary little-endian float32",
+  "cells_in_source": 323957,
+  "explicit_adult_ages": [
+    "M4",
+    "P180",
+    "P56",
+    "P90",
+    "W11",
+    "W12",
+    "W8",
+    "W9"
+  ],
+  "cells_in_adult_subset": 241354,
+  "MG_cells": 7440,
+  "MG_source_sample_labels": [
+    "10x3_Ms_WT_P180",
+    "10x3_Ms_WT_P90",
+    "10x_Retina0313v2",
+    "10x_Retina0423Cd73N",
+    "10x_Retina0426Cd73N",
+    "10x_mouse_CD90",
+    "10x_retina0315CD73NDRv2",
+    "10x_retina0315CD73Nv2",
+    "10x_retina0315CD73Nv3",
+    "10x_retina0401CD73Nv3",
+    "10x_retina_WT_4M",
+    "rgc_T2",
+    "rgc_T4",
+    "rgc_T5",
+    "rgc_T8_MPTK_2",
+    "rgc_T9_MPTK_3"
+  ],
+  "expression_detection": "atlas expression value >0; descriptive, not differential expression",
+  "controls": "Glul and Rlbp1 MG > Rod; Rho Rod > MG"
+}

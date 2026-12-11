@@ -1,0 +1,16 @@
+[
+  {
+    "bad_byte_start": 659903178,
+    "next_valid_block": 659910805,
+    "last_complete_row": "chr8\t124040231\t124040481\tLL_8_CAAGAGTATGGGTTATGAGTCG\t1",
+    "error": "Error -3 while decompressing data: invalid distance too far back",
+    "next_complete_row": "chr8\t125561906\t125562097\tLL_8_ACACAGAACACTAAGGTCAGAA\t2"
+  },
+  {
+    "bad_byte_start": 659963268,
+    "next_valid_block": 659976751,
+    "last_complete_row": "chr8\t125581437\t125581479\tLL_8_AGAGAACATGTCTATGCGTACC\t1",
+    "error": "Error -3 while decompressing data: incorrect data check",
+    "next_complete_row": "chr8\t124239082\t124239465\tLL_8_CAAGAGTATGTGCTGAGTTCCT\t1"
+  }
+]

@@ -1,0 +1,17 @@
+scope	metric	value	status	source
+GSE276923	separate WT ATAC sample records	4	verified; two at 2.5 mo and two at 5 mo	GEO GSE276923 MINiML and Yuan et al. Results
+GSE276923	sex design	one male and one female per age group	reported; sex-to-GSM assignment unresolved	Yuan et al. Results
+mouse UMAP	ATAC nuclei	27359	verified figure label and Results; pooled BigWig membership unverified	Yuan et al. Figure S2E and Results
+mouse ATAC Methods	ATAC nuclei	51220	reported; relationship to 27359 and BigWig unresolved	Yuan et al. Mouse sequence data analysis
+mouse RNA	RNA nuclei	27359 in Fig. S2C; 53299 in Methods	reported; RNA counts cannot be used for MG ATAC	Yuan et al. Figure S2C and Methods
+mouse ATAC	ATAC cell types	13	verified published label set; labels transferred from RNA	Yuan et al. Figure S2E and Results
+mouse ATAC	union accessible regions	124056	reported across all 13 types	Yuan et al. Results
+mouse ATAC	cell-type-specific accessible regions	53899	reported and labelled in figure; individual intervals not found in audit	Yuan et al. Figure S2F and Results
+mouse ATAC	Signac TSS enrichment filter	>5	reported cutoff; achieved median and distribution unpublished in inspected sources	Yuan et al. Methods
+mouse ATAC	Unique_usable_reads filter	>1000	reported cutoff; definition/achieved counts not released with barcodes	Yuan et al. Methods
+mouse ATAC	doublet removal	Scrublet	reported method; scores, cutoffs and removal counts not found	Yuan et al. Methods
+mouse ATAC	FRiP	NA	published threshold and per-nucleus/per-cell-type values not found	Yuan et al. Methods and supplement
+pooled MG	ATAC nuclei contributing	NA	final post-QC barcodes and track manifest not located	GEO 4DN Eye Epigenomics article supplement and code
+pooled MG	total usable fragments contributing	NA	input membership and normalization denominator unavailable	GEO 4DN Eye Epigenomics article supplement and code
+GSE236627	healthy WT MG biological replicates	2	verified; 6 months, bulk MACS-enriched Müller cells	Grosche et al. Figure 4A and GEO GSM8031895/GSM8031896
+GSE236627	independently identifiable healthy WT peak files	1	WT NarrowPeak attached to GSM8031895; no separate GSM8031896 peak release	GEO GSE236627 RAW tar and family MINiML

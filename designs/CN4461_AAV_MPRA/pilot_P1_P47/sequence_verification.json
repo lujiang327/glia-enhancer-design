@@ -1,0 +1,60 @@
+{
+  "MG_P1": {
+    "peak_id": "retina_peak_044687",
+    "hg38_bed": [
+      "chr13",
+      27504892,
+      27505392
+    ],
+    "parent_length": 500,
+    "fragment_length": 550,
+    "orientation": "hg38 reference forward as recorded in project library",
+    "parent_sha256": "0219404bf6c23c6758460ed55142bd69af6385edfbb2dfcc1ea29b3b791b86a0",
+    "fragment_sha256": "221ed90972bb3e9432c6bb5835f252ad835e83e84ab524f8e6d216570c5a06bf",
+    "internal_parent_site_starts_1based": {
+      "MluI": [],
+      "SacI": [],
+      "EcoRV": [],
+      "PmlI": []
+    },
+    "assembled_restriction_site_counts": {
+      "MluI": 1,
+      "SacI": 1,
+      "EcoRV": 1,
+      "PmlI": 1
+    },
+    "assembled_length": 4738,
+    "non_enhancer_reference_bases_preserved": true
+  },
+  "MG_P47": {
+    "peak_id": "retina_peak_054663",
+    "hg38_bed": [
+      "chr14",
+      104157010,
+      104157510
+    ],
+    "parent_length": 500,
+    "fragment_length": 550,
+    "orientation": "hg38 reference forward as recorded in project library",
+    "parent_sha256": "42923e2c58f5cb85455d7d0b69bc50238d4b2f9aa809accf84cce8dae462daa9",
+    "fragment_sha256": "6853e5df61e447c72c0984faf8f728b3d108175e158c1a43a20572a2ee61b5a0",
+    "internal_parent_site_starts_1based": {
+      "MluI": [],
+      "SacI": [
+        123
+      ],
+      "EcoRV": [],
+      "PmlI": [
+        92
+      ]
+    },
+    "assembled_restriction_site_counts": {
+      "MluI": 1,
+      "SacI": 2,
+      "EcoRV": 1,
+      "PmlI": 2
+    },
+    "assembled_length": 4738,
+    "non_enhancer_reference_bases_preserved": true
+  }
+}

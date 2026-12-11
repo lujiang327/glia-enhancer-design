@@ -1,0 +1,164 @@
+{
+  "tested": 147359,
+  "eligible": 21269,
+  "mapped": 12071,
+  "top1000_mapped": 634,
+  "mapped_mouse_mg_positive": 10655,
+  "mapping_rule": "Single hg38\u2192mm39 chain with \u2265400 aligned human bases, then single complete ungapped mm39\u2192mm10 remap. No sequence-identity or reciprocal-liftover check for the expanded set.",
+  "mouse_rule": "Mean published mouse retinal ATAC RPKM over mapped interval. Missing signal within the BigWig interval counts as zero. Specificity is MG divided by the largest off-target mean when denominator is positive.",
+  "weight_rule": "2,000 independent uniform multipliers from 0.5 to 1.5 on the original weights followed by renormalization. Not a statistical confidence interval.",
+  "parents": {
+    "MG_P1": {
+      "parent_rank": 1,
+      "peak_id": "retina_peak_044687",
+      "chrom": "chr13",
+      "start": 27504892,
+      "end": 27505392,
+      "nearest_gene": "MTIF3",
+      "original_score": 0.9941649426,
+      "minimum_pairwise_logFC": 2.49431076047951,
+      "observed_specificity_log2_ratio": 2.6639105192650794,
+      "primary_logFC": 6.46297216446878,
+      "primary_FDR": 6.55325191349517e-62,
+      "muller_mean_cpm": 44.53056579860976,
+      "primary_minimum_donor_logFC": 4.77772184041439,
+      "minimum_glial_lodo_logFC": 2.23557765387729,
+      "maximum_glial_lodo_FDR": 1.52655718501661e-05,
+      "mouse_mm10": "chr5:146993910-146994395",
+      "mouse_aligned_bp": 482,
+      "mouse_mg_RPKM": 215.5227035679768,
+      "mouse_top_off_RPKM": 6.777492751288659,
+      "mouse_top_off_type": "ON_cone_bipolar",
+      "mouse_mg_over_top_off": 31.799768952463687,
+      "scenario_ranks": {
+        "original": {
+          "among_all_eligible": 1,
+          "among_top1000": 1
+        },
+        "MG_accessibility": {
+          "among_all_eligible": 513,
+          "among_top1000": 24
+        },
+        "worst_pairwise_effect": {
+          "among_all_eligible": 124,
+          "among_top1000": 79
+        },
+        "observed_specificity": {
+          "among_all_eligible": 41,
+          "among_top1000": 32
+        },
+        "accessibility_plus_specificity": {
+          "among_all_eligible": 1,
+          "among_top1000": 1
+        },
+        "donor_robustness": {
+          "among_all_eligible": 2,
+          "among_top1000": 2
+        },
+        "atlas_worst_pairwise_FDR": {
+          "among_all_eligible": 11,
+          "among_top1000": 9
+        }
+      },
+      "weight_trials_5_50_95_rank": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "weight_trials_top1000_fraction": 1.0,
+      "human_dominating_top1000": 0,
+      "human_dominating_below_cutoff": 0,
+      "cross_species_dominating": 0,
+      "cross_species_candidates": [],
+      "mouse_strength_rank_all_mapped": 150
+    },
+    "MG_P47": {
+      "parent_rank": 47,
+      "peak_id": "retina_peak_054663",
+      "chrom": "chr14",
+      "start": 104157010,
+      "end": 104157510,
+      "nearest_gene": "KIF26A",
+      "original_score": 0.9687699831,
+      "minimum_pairwise_logFC": 2.35116899866951,
+      "observed_specificity_log2_ratio": 2.4816291403262003,
+      "primary_logFC": 4.64705325797442,
+      "primary_FDR": 3.30459420387642e-56,
+      "muller_mean_cpm": 44.133090985680724,
+      "primary_minimum_donor_logFC": 3.75487234129894,
+      "minimum_glial_lodo_logFC": 2.11527659131118,
+      "maximum_glial_lodo_FDR": 8.46030946816907e-06,
+      "mouse_mm10": "chr12:112162751-112163158",
+      "mouse_aligned_bp": 401,
+      "mouse_mg_RPKM": 0.0,
+      "mouse_top_off_RPKM": 7.3472835906307585,
+      "mouse_top_off_type": "Rods",
+      "mouse_mg_over_top_off": 0.0,
+      "scenario_ranks": {
+        "original": {
+          "among_all_eligible": 47,
+          "among_top1000": 47
+        },
+        "MG_accessibility": {
+          "among_all_eligible": 529,
+          "among_top1000": 26
+        },
+        "worst_pairwise_effect": {
+          "among_all_eligible": 234,
+          "among_top1000": 144
+        },
+        "observed_specificity": {
+          "among_all_eligible": 81,
+          "among_top1000": 67
+        },
+        "accessibility_plus_specificity": {
+          "among_all_eligible": 2,
+          "among_top1000": 2
+        },
+        "donor_robustness": {
+          "among_all_eligible": 70,
+          "among_top1000": 70
+        },
+        "atlas_worst_pairwise_FDR": {
+          "among_all_eligible": 4,
+          "among_top1000": 3
+        }
+      },
+      "weight_trials_5_50_95_rank": [
+        15.0,
+        51.0,
+        120.0
+      ],
+      "weight_trials_top1000_fraction": 1.0,
+      "human_dominating_top1000": 1,
+      "human_dominating_below_cutoff": 0,
+      "cross_species_dominating": 1,
+      "cross_species_candidates": [
+        {
+          "parent_rank": 1,
+          "peak_id": "retina_peak_044687",
+          "chrom": "chr13",
+          "start": 27504892,
+          "end": 27505392,
+          "nearest_gene": "MTIF3",
+          "original_score": 0.9941649426,
+          "minimum_pairwise_logFC": 2.49431076047951,
+          "observed_specificity_log2_ratio": 2.6639105192650794,
+          "primary_logFC": 6.46297216446878,
+          "primary_FDR": 6.55325191349517e-62,
+          "muller_mean_cpm": 44.53056579860976,
+          "primary_minimum_donor_logFC": 4.77772184041439,
+          "minimum_glial_lodo_logFC": 2.23557765387729,
+          "maximum_glial_lodo_FDR": 1.52655718501661e-05,
+          "mouse_mm10": "chr5:146993910-146994395",
+          "mouse_aligned_bp": 482,
+          "mouse_mg_RPKM": 215.5227035679768,
+          "mouse_top_off_RPKM": 6.777492751288659,
+          "mouse_top_off_type": "ON_cone_bipolar",
+          "mouse_mg_over_top_off": 31.799768952463687
+        }
+      ],
+      "mouse_strength_rank_all_mapped": 10656
+    }
+  }
+}

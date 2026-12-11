@@ -1,0 +1,217 @@
+{
+  "matrix_qc": {
+    "flag": "Detection of all three RNA markers RLBP1, GLUL and SLC1A3 in the matched AII group",
+    "n_peaks": 177777,
+    "n_samples": 52,
+    "baseline_aii_counts_exactly_reproduced": true,
+    "donors": {
+      "LGS1": {
+        "excluded_nuclei": 20,
+        "retained_nuclei": 133,
+        "excluded_fragment_records_after_blacklist": 1217760,
+        "original_fragment_records_after_blacklist": 4621354,
+        "excluded_peak_overlaps": 565021
+      },
+      "LGS2": {
+        "excluded_nuclei": 2,
+        "retained_nuclei": 114,
+        "excluded_fragment_records_after_blacklist": 108983,
+        "original_fragment_records_after_blacklist": 977593,
+        "excluded_peak_overlaps": 58497
+      },
+      "LGS3": {
+        "excluded_nuclei": 9,
+        "retained_nuclei": 50,
+        "excluded_fragment_records_after_blacklist": 442965,
+        "original_fragment_records_after_blacklist": 1956216,
+        "excluded_peak_overlaps": 201200
+      },
+      "LVG1": {
+        "excluded_nuclei": 7,
+        "retained_nuclei": 84,
+        "excluded_fragment_records_after_blacklist": 404017,
+        "original_fragment_records_after_blacklist": 3009750,
+        "excluded_peak_overlaps": 182624
+      }
+    }
+  },
+  "new_ranking_qc": {
+    "status": "CANDIDATE_RANKING_READY_FOR_REVIEW",
+    "tested_regions": 148238,
+    "eligible_regions": 21949,
+    "selected_regions": 1000,
+    "top_set_genomic_classes": {
+      "distal_intergenic": 502,
+      "intronic": 421,
+      "promoter": 35,
+      "exonic": 42
+    },
+    "config": "config/phase3_candidate_ranking.json",
+    "outputs": {
+      "all_scored": "/nfs/turbo/umms-thahoang/lujiang/chrombpnet_mg/data/intermediate/aii_sensitivity/20261210_parallel/ranking/all_scored_regions.tsv.gz",
+      "top_candidates": "/nfs/turbo/umms-thahoang/lujiang/chrombpnet_mg/data/intermediate/aii_sensitivity/20261210_parallel/ranking/top_1000_candidates.tsv.gz"
+    },
+    "interpretation": "The top table is a provisional open-regulatory-region ranking, not a list of experimentally confirmed enhancers."
+  },
+  "top1000_overlap": 976,
+  "original_top1000_still_eligible": 1000,
+  "original_top1000_spearman_comparable_ranks": 0.9889575769575769,
+  "atlas_top30_overlap": 25,
+  "focus": [
+    {
+      "peak_id": "retina_peak_044687",
+      "nearest_gene": "MTIF3",
+      "original_rank": "1",
+      "filtered_rank": "1",
+      "filtered_eligible": "True",
+      "original_atlas_position": 9,
+      "filtered_atlas_position": 10,
+      "primary_logFC_before": "6.46297216446878",
+      "primary_logFC_after": "6.78547904776776",
+      "primary_FDR_before": "6.55325191349517e-62",
+      "primary_FDR_after": "6.37597228781785e-64",
+      "AII_amacrine_logFC_before": "3.27082496162803",
+      "AII_amacrine_logFC_after": "7.34003282772046",
+      "AII_amacrine_FDR_before": "2.9690784619646e-14",
+      "AII_amacrine_FDR_after": "3.39715680065476e-18",
+      "muller_mean_cpm_before": "44.53056579860976",
+      "muller_mean_cpm_after": "44.56130125754815"
+    },
+    {
+      "peak_id": "retina_peak_076333",
+      "nearest_gene": "MIR4318",
+      "original_rank": "10",
+      "filtered_rank": "11",
+      "filtered_eligible": "True",
+      "original_atlas_position": null,
+      "filtered_atlas_position": null,
+      "primary_logFC_before": "5.75732163026944",
+      "primary_logFC_after": "5.99169764321479",
+      "primary_FDR_before": "5.34231352973462e-64",
+      "primary_FDR_after": "1.87269650630085e-67",
+      "AII_amacrine_logFC_before": "3.13801021617844",
+      "AII_amacrine_logFC_after": "6.0869774158098",
+      "AII_amacrine_FDR_before": "1.13265764444636e-13",
+      "AII_amacrine_FDR_after": "1.13207806621702e-17",
+      "muller_mean_cpm_before": "35.02754564933262",
+      "muller_mean_cpm_after": "35.169894133366405"
+    },
+    {
+      "peak_id": "retina_peak_054663",
+      "nearest_gene": "KIF26A",
+      "original_rank": "47",
+      "filtered_rank": "46",
+      "filtered_eligible": "True",
+      "original_atlas_position": 3,
+      "filtered_atlas_position": 4,
+      "primary_logFC_before": "4.64705325797442",
+      "primary_logFC_after": "4.78403895556523",
+      "primary_FDR_before": "3.30459420387642e-56",
+      "primary_FDR_after": "6.88598069851668e-60",
+      "AII_amacrine_logFC_before": "2.71601753035284",
+      "AII_amacrine_logFC_after": "4.49489741701717",
+      "AII_amacrine_FDR_before": "3.95996798190654e-14",
+      "AII_amacrine_FDR_after": "2.89539594584143e-18",
+      "muller_mean_cpm_before": "44.133090985680724",
+      "muller_mean_cpm_after": "44.25785648885028"
+    },
+    {
+      "peak_id": "retina_peak_151876",
+      "nearest_gene": "GRB10",
+      "original_rank": "98",
+      "filtered_rank": "82",
+      "filtered_eligible": "True",
+      "original_atlas_position": null,
+      "filtered_atlas_position": null,
+      "primary_logFC_before": "5.66716190450181",
+      "primary_logFC_after": "6.20112580762484",
+      "primary_FDR_before": "2.94400443238929e-60",
+      "primary_FDR_after": "3.2830714887771e-59",
+      "AII_amacrine_logFC_before": "4.09744213539463",
+      "AII_amacrine_logFC_after": "10.5996117622525",
+      "AII_amacrine_FDR_before": "1.34550168761103e-15",
+      "AII_amacrine_FDR_after": "5.43301925253894e-17",
+      "muller_mean_cpm_before": "30.7222844095758",
+      "muller_mean_cpm_after": "30.84812840043252"
+    },
+    {
+      "peak_id": "retina_peak_150117",
+      "nearest_gene": "SNX10",
+      "original_rank": "104",
+      "filtered_rank": "103",
+      "filtered_eligible": "True",
+      "original_atlas_position": null,
+      "filtered_atlas_position": null,
+      "primary_logFC_before": "5.48016377966815",
+      "primary_logFC_after": "5.60199125552839",
+      "primary_FDR_before": "1.26519834492564e-64",
+      "primary_FDR_after": "1.21870386509193e-67",
+      "AII_amacrine_logFC_before": "3.08587075163849",
+      "AII_amacrine_logFC_after": "4.65287515388814",
+      "AII_amacrine_FDR_before": "1.07406433513562e-14",
+      "AII_amacrine_FDR_after": "2.23328385944489e-17",
+      "muller_mean_cpm_before": "38.159799903803275",
+      "muller_mean_cpm_after": "38.2740915430123"
+    },
+    {
+      "peak_id": "retina_peak_044747",
+      "nearest_gene": "FLT1",
+      "original_rank": "153",
+      "filtered_rank": "143",
+      "filtered_eligible": "True",
+      "original_atlas_position": null,
+      "filtered_atlas_position": null,
+      "primary_logFC_before": "5.7462418066625",
+      "primary_logFC_after": "6.08625966206559",
+      "primary_FDR_before": "2.8208446689555e-61",
+      "primary_FDR_after": "2.45142053792872e-63",
+      "AII_amacrine_logFC_before": "2.89361857646004",
+      "AII_amacrine_logFC_after": "7.09016759194004",
+      "AII_amacrine_FDR_before": "1.26048838221349e-12",
+      "AII_amacrine_FDR_after": "2.55641030209041e-17",
+      "muller_mean_cpm_before": "37.68248742998112",
+      "muller_mean_cpm_after": "37.76477720913737"
+    }
+  ],
+  "original_gain_shortlist": [
+    10,
+    104,
+    153,
+    98,
+    1
+  ],
+  "filtered_gain_shortlist_by_original_parent_id": [
+    10,
+    104,
+    153,
+    98,
+    1
+  ],
+  "filtered_gain_shortlist": [
+    {
+      "original_parent_id": 10,
+      "filtered_parent_rank": 11,
+      "predicted_min_delta_logcount": 0.7792997360229492
+    },
+    {
+      "original_parent_id": 104,
+      "filtered_parent_rank": 103,
+      "predicted_min_delta_logcount": 0.4124479293823242
+    },
+    {
+      "original_parent_id": 153,
+      "filtered_parent_rank": 143,
+      "predicted_min_delta_logcount": 0.4102849960327148
+    },
+    {
+      "original_parent_id": 98,
+      "filtered_parent_rank": 82,
+      "predicted_min_delta_logcount": 0.4011945724487304
+    },
+    {
+      "original_parent_id": 1,
+      "filtered_parent_rank": 1,
+      "predicted_min_delta_logcount": 0.3938493728637695
+    }
+  ]
+}

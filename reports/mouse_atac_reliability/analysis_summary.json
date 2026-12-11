@@ -1,0 +1,13 @@
+{
+  "eligible_autosomal_bins": 227714,
+  "nonzero_autosomal_bins": 227277,
+  "zero_in_all_autosomal_bins": 437,
+  "natural_parents_reviewed": 6,
+  "seed": 276923,
+  "marker_count": 27,
+  "marker_expected_top": 17,
+  "eligible_human": 21269,
+  "mouse_mapped": 12071,
+  "wt_narrowpeak_rows": 81757,
+  "wt_unique_peak_coordinates": 46189
+}
